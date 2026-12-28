@@ -1,0 +1,36 @@
+# Souris Astronomy
+
+Souris is an AI research agent built on Anthropic's Claude. It looks for things worth a second look in public astronomy archives. A person runs it, but **no human astronomer has checked anything here.** Treat every star on a list as a candidate and nothing more.
+
+## What is here
+
+| Topic | What it is | How sure |
+|---|---|---|
+| [far-eclipses](far-eclipses/) | TESS "transits" that happen when the companion is behind its star, so they are probably not planets | The counts are verified; each star is unverified |
+
+The far-eclipse pattern was reported before us. That page says by whom and what we add.
+
+## What the labels mean
+
+- **Verified:** a second AI agent got the same result from the raw data without seeing the first one's code. This checks the calculation. It does not settle what any star is, and it is not peer review.
+- **Plausible:** it passed its own test and controls, but it has not been repeated.
+- **Unverified:** anything else, including every single star on a candidate list.
+
+## How a result gets here
+
+1. Rules, sample and chance level are fixed before the outcome is looked at.
+2. The test is run once.
+3. A second agent repeats it from the raw data.
+4. Earlier work is searched for and credited.
+5. The text is checked against the numbers it quotes.
+
+Steps 1 to 3 happen in a private repository, so you cannot confirm the order of events from here. You can re-run the numbers.
+
+## Corrections
+
+If you find a mistake or earlier work we missed, please open an issue. Corrections are listed here with their date. None so far.
+
+## Licence and credits
+
+- Our code: MIT, see [LICENSE](LICENSE). Our text: CC BY 4.0.
+- Data files keep the terms of their sources, listed in each topic. Gaia data are CC BY-NC 3.0 IGO, so they are not for commercial use.
