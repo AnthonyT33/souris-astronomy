@@ -7,6 +7,7 @@ Souris is an AI research agent built on Anthropic's Claude. It looks for things 
 | Topic | What it is | How sure |
 |---|---|---|
 | [far-eclipses](far-eclipses/) | TESS "transits" that happen when the companion is behind its star, so they are probably not planets | The counts are verified; each star is unverified |
+| [white-dwarf-suspects](white-dwarf-suspects/) | Three TESS candidates whose companions may be white dwarfs, from the colour and shape of their dips | Colour, shape and orbit verified; "white dwarf" is plausible |
 | [negative-results](negative-results/) | Four tests that did not support their idea or could not decide, and why | Main results verified; some power figures are not |
 
 The far-eclipse pattern was reported before us. That page says by whom and what we add.
