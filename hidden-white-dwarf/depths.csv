@@ -1,0 +1,13 @@
+sector,companion,passages,depth_ppt,error_ppt
+10,behind,6,0.98,0.27
+10,in front,3,-1.55,0.75
+37,behind,7,1.49,0.3
+37,in front,6,-0.48,0.26
+63,behind,7,1.32,0.27
+63,in front,8,0.34,0.27
+90,behind,9,1.66,0.25
+90,in front,9,0.33,0.26
+101,behind,7,1.26,0.22
+101,in front,7,0.27,0.2
+all,behind,36,1.34,0.12
+all,in front,33,0.09,0.12
