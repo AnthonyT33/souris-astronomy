@@ -39,7 +39,7 @@ The dips come about two hours earlier than Gaia's orbit alone predicts, which is
 
 ## The wider search
 
-We looked at 4,964 cool stars with Gaia DR4 velocity orbits, in two groups, besides the known cases used as a test. About 4,200 had usable data. This is the only new system that passed every check. One more, TIC 237357886, shows a weak blip that we could not decide. Seven others also dip only when the companion is behind, but they are ordinary pairs of stars that graze on one side, or are likely to be: their dips are V-shaped, or they lack the ultraviolet light a white dwarf would need. The code recovered four known suspects: TOI 5307, 5761, 6493 and 6936. It finds about half of all dips of 2 parts per thousand and a fifth of those of 1 part per thousand, so it misses many cool white dwarfs. The wider search is unverified.
+We looked at 4,964 cool stars with Gaia DR4 velocity orbits, in two groups, besides the known cases used as a test. In about 4,200 of them TESS covered the three passages or more that we required. This is the only new system that passed every check. One more, TIC 237357886, shows a weak blip that we could not decide. Seven others also dip only when the companion is behind, but they are ordinary pairs of stars that graze on one side, or are likely to be: their dips are V-shaped, or they lack the ultraviolet light a white dwarf would need. The code recovered four known suspects: TOI 5307, 5761, 6493 and 6936. It finds about half of all dips of 2 parts per thousand and a fifth of those of 1 part per thousand, so it misses many cool white dwarfs. The wider search is unverified.
 
 ## Limits
 
