@@ -37,11 +37,14 @@ We found this dip in four TESS sectors. Their timing predicts the dips in a fift
 
 - Both orbits are in the Gaia DR4 catalogue.
 - **TIC 423568264:** [Skydex](https://github.com/WoshuaJolk/skydex), a public collection of findings, listed the companion as dark in December 2026, before us, and gave it 0.62 Suns. Its search of TESS data did not find the dip. The star is a known spotted variable (ASASSN-V J122258.41-192405.3).
-- **TIC 238067278:** the public search log [transit-trials](https://github.com/derek/transit-trials) checked this star in December 2026 and recorded no dips.
+- **TIC 238067278:** others looked before us and disagree.
+  - The public search log [transit-trials](https://github.com/derek/transit-trials) checked this star in December 2026 and recorded no dips.
+  - The public review [eclipses-by-appointment](https://github.com/Snowstar38/eclipses-by-appointment) lists it as refuted (25 December 2026): "Huge brightness swings in one sector only, an instrumental fault; many other covered dates are perfectly flat." It also notes that an earlier list had flagged the star as an eclipse candidate. We could not find that list, so someone may have proposed eclipses here before us.
+  - **Our answer:** the swings are real faults in the public light curves, in seven sectors. Leaving those out, the dip is still there: 1.69 ± 0.12 parts per thousand in the eight clean sectors, and -0.09 ± 0.13 in front.
 - Neither star is on the TESS list of planet candidates or in the VSX catalogue as eclipsing. We found no paper on either (searched 30 December 2026 by their catalogue names).
 - **Not checked:** SIMBAD, which was offline, and the 2,597 stars with extra ultraviolet light in [arXiv:2609.25216](https://arxiv.org/abs/2609.25216). We found no public copy of that list. It may include TIC 238067278. Please tell us if we missed something.
 
-**What we add:** the dips.
+**What we add:** clear measurements of both dips, and the ultraviolet evidence for TIC 238067278.
 
 The dips of TIC 423568264 come about two hours earlier than Gaia's orbit alone predicts, which is within Gaia's error at about two sigma. Folded exactly on Gaia's period, that dip smears out. This may be why Skydex did not see it. We have not repeated their search.
 
