@@ -39,7 +39,7 @@ We found this dip in four TESS sectors. Their timing predicts the dips in a fift
 - **TIC 423568264:** [Skydex](https://github.com/WoshuaJolk/skydex), a public collection of findings, listed the companion as dark in December 2026, before us, and gave it 0.62 Suns. Its search of TESS data did not find the dip. The star is a known spotted variable (ASASSN-V J122258.41-192405.3).
 - **TIC 238067278:** the public search log [transit-trials](https://github.com/derek/transit-trials) checked this star in December 2026 and recorded no dips.
 - Neither star is on the TESS list of planet candidates or in the VSX catalogue as eclipsing. We found no paper on either (searched 30 December 2026 by their catalogue names).
-- **Not checked:** the full table of 2,597 stars with extra ultraviolet light in [arXiv:2609.25216](https://arxiv.org/abs/2609.25216), which may include TIC 238067278, and SIMBAD, which was offline. Please tell us if we missed something.
+- **Not checked:** SIMBAD, which was offline, and the 2,597 stars with extra ultraviolet light in [arXiv:2609.25216](https://arxiv.org/abs/2609.25216). We found no public copy of that list. It may include TIC 238067278. Please tell us if we missed something.
 
 **What we add:** the dips.
 
