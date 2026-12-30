@@ -47,10 +47,11 @@ The dips of TIC 423568264 come about two hours earlier than Gaia's orbit alone p
 
 ## The search behind this
 
-We looked at 8,685 stars with Gaia DR4 velocity orbits, in four groups, besides the known cases used as a test. In about 7,660 of them TESS covered the three passages or more that we required. These two are the only new systems that passed every check.
+We looked at 15,506 stars with Gaia DR4 velocity orbits, in five groups, besides the known cases used as a test. In 13,786 of them TESS covered the three passages or more that we required. These two are the only new systems that passed every check.
 
 - **It finds known cases.** The code recovered the suspects TOI 5307, 5761, 6493 and 6936. It also found TIC 290048573, an eclipsing white dwarf at 56 parsecs, without our knowing that [Skydex](https://github.com/WoshuaJolk/skydex) had published it the same day. The credit for that one is theirs.
-- **Others fail.** Eight more stars dip only when the companion is behind but are, or are likely to be, pairs of ordinary stars that graze on one side. Most have V-shaped or rounded dips; several lack the ultraviolet light a white dwarf would need. One more, TIC 237357886, shows a weak blip that we could not decide.
+- **Others fail.** About twenty more stars passed the first test but not the later ones. Most are, or are likely to be, pairs of ordinary stars: their dips are V-shaped or rounded, they also dip deeply near the time the companion is in front, or they lack the ultraviolet light a white dwarf would need. One more, TIC 237357886, shows a weak blip that we could not decide.
+- **The count makes sense.** GALEX shows 68 stars in the sample that are far too bright in the far ultraviolet for their colour, probably because of a hot white dwarf. By the odds of a lined-up orbit, about 3 of them should show a visible dip. We found one, TIC 238067278; chance gives one or none about one time in five.
 - **It misses many.** It finds about half of all dips of 2 parts per thousand and a fifth of those of 1 part per thousand, measured in the first group.
 
 The wider search is unverified.
