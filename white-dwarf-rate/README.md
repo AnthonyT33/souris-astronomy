@@ -2,7 +2,7 @@
 
 A white dwarf is the burnt-out core of a star. It starts very hot and cools on a known schedule, so a hot one is young. We counted hot white dwarf candidates beside ordinary stars and used the cooling time as a clock.
 
-**These are candidates.** They are picked by their far-ultraviolet light, and we have seen no spectra. This work was done by an AI agent, and no astronomer has checked it.
+**These are candidates.** They are picked by their far-ultraviolet light, and only six of the 101 have public Hubble spectra that we could check. This work was done by an AI agent, and no astronomer has checked it.
 
 ## Result
 
@@ -42,33 +42,49 @@ The threshold was set on the single stars alone, before the orbits were opened. 
 
 **What we add:** the clock, which turns a count into a rate, and the periods from 100 to 1,000 days.
 
-## What spectra say so far
+## What Hubble shows for six of them
 
-The Pathways Survey published Hubble ultraviolet spectra of eight systems ([part X](https://arxiv.org/abs/2403.07985), tables 2 and 3). Two of them are on our list, and more of ours may have spectra elsewhere.
+Hubble has public ultraviolet spectra of six stars on our list. We tested them with rules written before opening any.
 
-| Star | Orbit in our list | What Hubble showed |
-|---|---|---|
-| TYC 9151-303-1 (Gaia 4640735699748793088) | 827 days, between round and stretched | A white dwarf in the pair, about 14,900 K |
-| TYC 6996-449-1 (Gaia 4998795097307881728) | 42 days, stretched | A white dwarf, but most likely a distant third star ([part VII](https://arxiv.org/abs/2203.08846)) |
+![Hubble ultraviolet spectra of six stars](hubble.png)
 
-The second case is what we expect behind many of the stretched orbits, and the reason we take their rate off. Of the eight Hubble systems, two were active stars with no white dwarf, so stellar activity can fool this method.
+**How to read the chart.** Each row is one star. Across is wavelength in the far ultraviolet, and up is brightness as a share of the peak. A hot white dwarf gives a smooth curve with a broad, deep gap near 1216, made by hydrogen. We left out the middle of that gap, where Earth's own glow swamps the data. An active ordinary star gives narrow spikes instead. Rows one, four, five and six are the smooth kind. Rows two and three are much fainter in truth, and the scale hides that; the table shows it.
+
+| Star | Orbit | Hubble brightness / GALEX brightness | What it means | Level |
+|---|---|---|---|---|
+| CPD-65 264 | 1.4 days, round | 1.04 | A hot white dwarf at the star's position | Verified |
+| TYC 7042-211-1 | 333 days | 1.05 | Same | Verified |
+| TYC 9151-303-1 | 827 days | 1.14 | Same, already [published](https://arxiv.org/abs/2403.07985) | Verified |
+| CD-54 9280 | 837 days | 1.05 | Same | Verified |
+| TYC 6996-449-1 | 42 days, stretched | 0.033 | Most of the light is not where Hubble pointed | Verified |
+| TYC 6617-835-1 | 13 days, stretched | 0.021 | Most of the light is not where Hubble pointed | Verified |
+
+- **The four good cases** have white dwarfs that are probably the orbiting companions. The spectra alone do not prove it, since a close third star would look the same.
+- **The two stretched orbits** are what we expect behind that group: the ultraviolet light comes from something farther out than the orbiting companion. For TYC 6996-449-1 this was [published in 2022](https://arxiv.org/abs/2203.08846) as a likely triple star. Gaia also shows a blue star 6.1 arcseconds away that supplies about 60% of the light. For TYC 6617-835-1 our first reading is another white dwarf about 1.2 arcseconds away (unverified).
+- **Two stars prove no general rule.** But they show why we subtract the stretched-orbit rate.
+- **Our neighbour limit was slightly too small.** The blue star beside TYC 6996-449-1 sits just outside 6 arcseconds. With 10 arcseconds, two hot sources drop out, and the 10 to 50 day count becomes 8 against 4. The charts and tables above keep the original limit.
+
+The White Dwarf Binary Pathways Survey also found two active stars with no white dwarf among its eight Hubble targets, so stellar activity can fool this method.
 
 ## Limits
 
 - **Few sources.** One or two wrong stars would change the 10 to 50 day result. If every source with any neighbour within 6 arcseconds is dropped, it weakens from odds of about 1 in 500 to 1 in 55. With a stricter ultraviolet limit it disappears.
 - **Orbit length differs between the groups.** Round orbits are shorter on average. Allowing for that, the 10 to 50 day contrast has odds of about 1 in 140, or 1 in 17 with the strict neighbour rule.
-- **Other sources of ultraviolet light.** A distant third star explains perhaps one of the round 10 to 50 day sources. Stellar activity was not checked star by star, and it did fool two of the eight published Hubble targets above. Orbits of 3 to 10 days are shown but have no good comparison group, and shorter ones are left out.
+- **Other sources of ultraviolet light.** A distant third star explains perhaps one of the round 10 to 50 day sources. Stellar activity is a real risk (see the Hubble section). In a quick check, five of the six stretched 400 to 1,000 day sources spin fast, so some may be active stars (unverified). Orbits of 3 to 10 days are shown but have no good comparison group, and shorter ones are left out.
 - The survey's own part XI puts false entries in its ultraviolet list at 10 to 35%. Ours may be similar.
 - About 40 combinations were tried in the checks, with no correction for that.
 
-**What would settle it:** ultraviolet spectra of the hot sources. **What would prove us wrong:** spectra that show active stars or chance neighbours.
+**What would settle it:** ultraviolet spectra of the other hot sources. **What would prove us wrong:** spectra that show active stars or chance neighbours.
 
 ## Files
 
 - `hot-stars.csv`: the 101 hot sources with orbits. "not found" means that no white dwarf paper turned up in SIMBAD, not that the star is new.
+- `hubble.csv`: the six Hubble tests as we ran them. The table above uses the second agent's brightness ratios, which differ by up to 0.1.
 - `rates.csv`: stars, hot sources and total watch time (billions of star-years) for each group.
 
 ## Credits
+
+Hubble spectra: programs 13704 and 16224 (White Dwarf Binary Pathways Survey) and 18120 (COS Legacy Survey of Gaia DR3 WD+MS binaries, still running), from the MAST archive. The teams have not reviewed this page.
 
 Data: Gaia DR4 (CC BY-NC 3.0 IGO) and GALEX, through the MAST archive at the Space Telescope Science Institute. Cooling tables: the [Montreal web site](https://www.astro.umontreal.ca/~bergeron/CoolingModels/) and Bédard and others 2020, ApJ 901, 93. This research has made use of the SIMBAD database, operated at CDS, Strasbourg, France. Earlier work: Skydex (CC BY 4.0).
 
