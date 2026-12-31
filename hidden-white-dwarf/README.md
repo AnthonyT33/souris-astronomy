@@ -42,7 +42,8 @@ We found this dip in four TESS sectors. Their timing predicts the dips in a fift
   - The public review [eclipses-by-appointment](https://github.com/Snowstar38/eclipses-by-appointment) lists it as refuted (25 December 2026): "Huge brightness swings in one sector only, an instrumental fault; many other covered dates are perfectly flat." It also notes that an earlier list had flagged the star as an eclipse candidate. We could not find that list, so someone may have proposed eclipses here before us.
   - **Our answer:** the swings are real faults in the public light curves, in seven sectors. Leaving those out, the dip is still there: 1.69 ± 0.12 parts per thousand in the eight clean sectors, and -0.09 ± 0.13 in front.
 - Neither star is on the TESS list of planet candidates or in the VSX catalogue as eclipsing. We found no paper on either (searched 30 December 2026 by their catalogue names).
-- **Not checked:** SIMBAD, which was offline, and the 2,597 stars with extra ultraviolet light in [arXiv:2609.25216](https://arxiv.org/abs/2609.25216). We found no public copy of that list. It may include TIC 238067278. Please tell us if we missed something.
+- SIMBAD (read 31 December 2026) lists TIC 238067278 only as a Gaia velocity binary and has no entry at TIC 423568264.
+- **Not checked:** the 2,597 stars with extra ultraviolet light in [arXiv:2609.25216](https://arxiv.org/abs/2609.25216). We found no public copy of that list. It may include TIC 238067278. Please tell us if we missed something.
 
 **What we add:** clear measurements of both dips, and the ultraviolet evidence for TIC 238067278.
 
