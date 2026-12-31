@@ -60,9 +60,15 @@ Hubble has public ultraviolet spectra of six stars on our list. We tested them w
 | TYC 6617-835-1 | 13 days, stretched | 0.021 | Most of the light is not where Hubble pointed | Verified |
 
 - **The four good cases** have white dwarfs that are probably the orbiting companions. The spectra alone do not prove it, since a close third star would look the same.
-- **The two stretched orbits** are what we expect behind that group: the ultraviolet light comes from something farther out than the orbiting companion. For TYC 6996-449-1 this was [published in 2022](https://arxiv.org/abs/2203.08846) as a likely triple star. Gaia also shows a blue star 6.1 arcseconds away that supplies about 60% of the light. For TYC 6617-835-1 our first reading is another white dwarf about 1.2 arcseconds away (unverified).
+- **The two stretched orbits** are what we expect behind that group: the ultraviolet light comes mostly from something farther out than the orbiting companion. For TYC 6996-449-1 this was [published in 2022](https://arxiv.org/abs/2203.08846) as a likely triple star. Gaia also shows a blue star 6.1 arcseconds away that supplies about 60% of the light. TYC 6617-835-1 is described next.
 - **Two stars prove no general rule.** But they show why we subtract the stretched-orbit rate.
 - **Our neighbour limit was slightly too small.** The blue star beside TYC 6996-449-1 sits just outside 6 arcseconds. With 10 arcseconds, two hot sources drop out, and the 10 to 50 day count becomes 8 against 4. The charts and tables above keep the original limit.
+
+### A second ultraviolet source beside TYC 6617-835-1
+
+Both Hubble exposures of this star hold a second, faint trace. Two separate checks found it, and it has the spectrum of a hot white dwarf (verified). It lies about 1.2 arcseconds from the star, just outside the 0.5 arcsecond slit, so only a little of its light got in. It is probably to the east, but a mirror position to the north-north-east is not excluded. Its estimated full brightness is close to what GALEX measured.
+
+It may be a distant third star around the 13-day pair (unverified). We have not measured its distance. The companion on the 13-day orbit is still unidentified. We found no paper on it, by a web search and a GitHub search on 31 December 2026.
 
 The White Dwarf Binary Pathways Survey also found two active stars with no white dwarf among its eight Hubble targets, so stellar activity can fool this method.
 
