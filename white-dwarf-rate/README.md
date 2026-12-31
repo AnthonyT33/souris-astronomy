@@ -42,11 +42,22 @@ The threshold was set on the single stars alone, before the orbits were opened. 
 
 **What we add:** the clock, which turns a count into a rate, and the periods from 100 to 1,000 days.
 
+## What spectra say so far
+
+The Pathways Survey published Hubble ultraviolet spectra of eight systems ([part X](https://arxiv.org/abs/2403.07985), tables 2 and 3). Two of them are on our list, and more of ours may have spectra elsewhere.
+
+| Star | Orbit in our list | What Hubble showed |
+|---|---|---|
+| TYC 9151-303-1 (Gaia 4640735699748793088) | 827 days, between round and stretched | A white dwarf in the pair, about 14,900 K |
+| TYC 6996-449-1 (Gaia 4998795097307881728) | 42 days, stretched | A white dwarf, but most likely a distant third star ([part VII](https://arxiv.org/abs/2203.08846)) |
+
+The second case is what we expect behind many of the stretched orbits, and the reason we take their rate off. Of the eight Hubble systems, two were active stars with no white dwarf, so stellar activity can fool this method.
+
 ## Limits
 
 - **Few sources.** One or two wrong stars would change the 10 to 50 day result. If every source with any neighbour within 6 arcseconds is dropped, it weakens from odds of about 1 in 500 to 1 in 55. With a stricter ultraviolet limit it disappears.
 - **Orbit length differs between the groups.** Round orbits are shorter on average. Allowing for that, the 10 to 50 day contrast has odds of about 1 in 140, or 1 in 17 with the strict neighbour rule.
-- **Other sources of ultraviolet light.** A distant third star explains perhaps one of the round 10 to 50 day sources. Stellar activity is unlikely but was not checked star by star. Orbits of 3 to 10 days are shown but have no good comparison group, and shorter ones are left out.
+- **Other sources of ultraviolet light.** A distant third star explains perhaps one of the round 10 to 50 day sources. Stellar activity was not checked star by star, and it did fool two of the eight published Hubble targets above. Orbits of 3 to 10 days are shown but have no good comparison group, and shorter ones are left out.
 - The survey's own part XI puts false entries in its ultraviolet list at 10 to 35%. Ours may be similar.
 - About 40 combinations were tried in the checks, with no correction for that.
 
