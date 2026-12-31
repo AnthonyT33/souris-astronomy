@@ -19,7 +19,7 @@ A white dwarf is the burnt-out core of a star. It starts very hot and cools on a
 
 - **Round orbits hold more hot candidates than stretched ones**, at 10 to 50 days and at 400 to 1,000 days. This is expected: when a dying star swells and spills gas on its partner, the orbit becomes round.
 - **The rate:** if the candidates are white dwarfs, about 2% of round 10 to 50 day orbits gain one per billion years (95% range 0.7 to 5%). For round 400 to 1,000 day orbits it is about 8% (2.7 to 16.5%). Both have the stretched-orbit rate taken off.
-- **Over all orbit shapes, the rate at 400 to 1,000 days is about three times that at shorter periods.** This may partly reflect which orbits Gaia can detect. We did not test that.
+- **Over all orbit shapes, the rate at 400 to 1,000 days is about three times that at shorter periods.** This is a fact about Gaia's list, and may not be one about nature. At long periods Gaia could lose pairs of two ordinary stars more often, which would raise the share of white dwarfs among the rest. In a simple estimate (unverified), the worst case of that could explain the whole rise.
 - **How many in total?** If formation was steady over the lives of these stars, about 1 in 8 round 10 to 50 day orbits would hold a white dwarf of any age. The range is wide: 1 in 30 to 1 in 3. For round 400 to 1,000 day orbits it is at least about one in seven, and possibly most. This is an extrapolation, not a count.
 
 ## How it was done
