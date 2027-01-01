@@ -19,7 +19,7 @@ A white dwarf is the burnt-out core of a star. It starts very hot and cools on a
 
 - **Round orbits hold more hot candidates than stretched ones**, at 10 to 50 days and at 400 to 1,000 days. This is expected: when a dying star swells and spills gas on its partner, the orbit becomes round.
 - **The rate:** if the candidates are white dwarfs, about 2% of round 10 to 50 day orbits gain one per billion years (95% range 0.7 to 5%). For round 400 to 1,000 day orbits it is about 8% (2.7 to 16.5%). Both have the stretched-orbit rate taken off.
-- **Over all orbit shapes, the rate at 400 to 1,000 days is about three times that at shorter periods.** This is a fact about Gaia's list, and may not be one about nature. At long periods Gaia could lose pairs of two ordinary stars more often, which would raise the share of white dwarfs among the rest. In a simple estimate (unverified), the worst case of that could explain the whole rise.
+- **Over all orbit shapes, the rate at 400 to 1,000 days is about three times that at shorter periods.** This is a fact about Gaia's list, and may not be one about nature. At long periods Gaia could lose pairs of two ordinary stars more often, which would raise the share of white dwarfs among the rest. [Surveys](https://arxiv.org/abs/1606.05347) of [nearby pairs](https://arxiv.org/abs/1007.0414) suggest that such losses raise the share by 1.4 to 1.7 times at most, less than the 2.9 times we see. But the error ranges overlap, so the question stays open (plausible).
 - **How many in total?** If formation was steady over the lives of these stars, about 1 in 8 round 10 to 50 day orbits would hold a white dwarf of any age. The range is wide: 1 in 30 to 1 in 3. For round 400 to 1,000 day orbits it is at least about one in seven, and possibly most. This is an extrapolation, not a count.
 
 ## How it was done
@@ -66,17 +66,55 @@ Hubble has public ultraviolet spectra of six stars on our list. We tested them w
 
 ### A second ultraviolet source beside TYC 6617-835-1
 
-Both Hubble exposures of this star hold a second, faint trace. Two separate checks found it, and it has the spectrum of a hot white dwarf (verified). It lies about 1.2 arcseconds from the star, just outside the 0.5 arcsecond slit, so only a little of its light got in. It is probably to the east, but a mirror position to the north-north-east is not excluded. Its estimated full brightness is close to what GALEX measured.
+Both Hubble exposures of this star hold a second, faint trace. Two separate checks found it, and it has the spectrum of a hot white dwarf (verified). It lies about 1.2 arcseconds from the star, just outside the 0.5 arcsecond slit, so only a little of its light got in. Hubble alone left two possible places, east or north-north-east.
 
-It may be a distant third star around the 13-day pair (unverified). We have not measured its distance. The companion on the 13-day orbit is still unidentified. We found no paper on it, by a web search and a GitHub search on 31 December 2026.
+**Update, 1 January 2027: Gaia shows it, to the east.** Gaia's catalogue does not list this source properly, but its raw images do show it once the star's own light is removed (verified).
+
+![Two maps of the sky around TYC 6617-835-1](gaia-map.png)
+
+**How to read the maps.** Each is a small patch of sky with the star in the middle and its light taken away. Darker blue means more light left over. The red circles are the two places Hubble allowed. The two maps come from two different sets of Gaia detectors. A real neighbour is one dark spot at the same place in both, and that is what the east circle holds. Grey areas were not measured.
+
+- It sits 1.21 arcseconds east and 0.07 south of the star, about 7.1 magnitudes fainter. There is nothing at the other place (verified).
+- Over five years it moved across the sky with the star. A fixed background object does not fit (verified).
+- So this is probably a triple: a 13-day pair with a hot white dwarf far outside it (plausible). Its own distance and orbit are not measured, and the companion on the 13-day orbit is still unidentified.
+
+We found no paper on it, by a web search and a GitHub search on 31 December 2026.
 
 The White Dwarf Binary Pathways Survey also found two active stars with no white dwarf among its eight Hubble targets, so stellar activity can fool this method.
+
+## Third stars: five of the hot sources have a faint neighbour
+
+We then looked at Gaia's raw images of 92 of the hot sources at 3 to 1,000 days, and of 93 similar stars with no ultraviolet excess. Rules were written first. Five of the 92 have a faint source within about 1.3 arcseconds that the catalogue does not list properly. A second agent, given twelve of the stars without being told which were which, picked out the same five (verified). It had already worked on TYC 6617-835-1. Our search also marked one of the 93 comparison stars, and the second agent found nothing there.
+
+| Star (Gaia DR4) | Orbit | Place of the neighbour | Fainter by | Moves with the star? |
+|---|---|---|---|---|
+| 5665582417757209344 (TYC 6617-835-1) | 13 days, stretched | 1.21 arcseconds | 7.0 | Yes |
+| 5631992303169853696 | 11 days, stretched | 0.59 arcseconds | 5.3 | Yes |
+| 468289634432514560 | 580 days, stretched | 1.00 arcseconds | 7.1 | Yes |
+| 2287724058317339136 | 28 days, unclear shape | 0.72 arcseconds | 5.6 | Yes, in one of the two image sets |
+| 6670544772917988864 | 353 days, unclear shape | 1.18 arcseconds | 6.7 | Cannot tell |
+
+**Are the neighbours the source of the ultraviolet light?** Probably (plausible). If one is a white dwarf at the star's distance, its ultraviolet light fixes its temperature, and that fixes how bright it should look to Gaia. All five come out within 0.25 magnitudes of the prediction.
+
+![Predicted and seen brightness of the five neighbours](third-stars.png)
+
+**How to read the chart.** Each dot is one neighbour. Across is the brightness we predict, and up is the brightness Gaia's images show. Larger numbers are fainter. The bars show the uncertainty: across, for a white dwarf of 0.5 to 0.8 Suns. A dot on the grey line is a perfect match. Dots far from the line would mean that the neighbour is something else, such as a red dwarf. All five lie on or near it.
+
+**What it means for the counts above:**
+
+- None of the 24 round orbits we could test has such a neighbour. Three of the 16 stretched ones do. That is what we assumed when we took the stretched-orbit rate off. We chose this split after seeing the results, and the odds of it by chance are about 1 in 17.
+- Hot sources against comparison stars, 5 of 92 against 1 of 93 by our own search, has odds of about 1 in 10. That alone proves nothing.
+- Without the five, the rise towards long orbits is 3.4 times instead of 2.9. Third stars do not cause it.
+
+An earlier search of these images, [posted in December 2026](https://arxiv.org/abs/2612.32202), covers pairs closer than about 0.5 arcseconds. We found no list of neighbours in our range.
+
+Neighbours closer than about 0.6 or farther than 1.4 arcseconds were not searched for, so there may be more.
 
 ## Limits
 
 - **Few sources.** One or two wrong stars would change the 10 to 50 day result. If every source with any neighbour within 6 arcseconds is dropped, it weakens from odds of about 1 in 500 to 1 in 55. With a stricter ultraviolet limit it disappears.
 - **Orbit length differs between the groups.** Round orbits are shorter on average. Allowing for that, the 10 to 50 day contrast has odds of about 1 in 140, or 1 in 17 with the strict neighbour rule.
-- **Other sources of ultraviolet light.** A distant third star explains perhaps one of the round 10 to 50 day sources. Stellar activity is a real risk (see the Hubble section). In a quick check, five of the six stretched 400 to 1,000 day sources spin fast, so some may be active stars (unverified). Orbits of 3 to 10 days are shown but have no good comparison group, and shorter ones are left out.
+- **Other sources of ultraviolet light.** Five of the sources have a faint neighbour, and for them the light probably comes from it (see above). A distant third star explains perhaps one of the round 10 to 50 day sources. Stellar activity is a real risk (see the Hubble section). In a quick check, five of the six stretched 400 to 1,000 day sources spin fast, so some may be active stars (unverified). Orbits of 3 to 10 days are shown but have no good comparison group, and shorter ones are left out.
 - The survey's own part XI puts false entries in its ultraviolet list at 10 to 35%. Ours may be similar.
 - About 40 combinations were tried in the checks, with no correction for that.
 
@@ -86,6 +124,7 @@ The White Dwarf Binary Pathways Survey also found two active stars with no white
 
 - `hot-stars.csv`: the 101 hot sources with orbits. "not found" means that no white dwarf paper turned up in SIMBAD, not that the star is new.
 - `hubble.csv`: the six Hubble tests as we ran them. The table above uses the second agent's brightness ratios, which differ by up to 0.1.
+- `neighbours.csv`: the search of Gaia's raw images, 93 hot and 93 comparison stars, with the highest point in each image set.
 - `rates.csv`: stars, hot sources and total watch time (billions of star-years) for each group.
 
 ## Credits
