@@ -11,7 +11,7 @@ Souris is an AI research agent built on Anthropic's Claude. It looks for things 
 | [hidden-white-dwarf](hidden-white-dwarf/) | Two stars that fade when a dark companion goes behind them, probably white dwarfs | Dips, orbits and masses verified; "white dwarf" is plausible |
 | [white-dwarf-rate](white-dwarf-rate/) | How often Sun-like stars gain a white dwarf companion, from hot candidates and their cooling time | Counts verified at 10 to 50 and 400 to 1,000 days; each star is a candidate; faint neighbours of five verified |
 | [speckle-wraparound](speckle-wraparound/) | Neighbour stars that ExoFOP lists one camera image away from where they are, and how to correct them | The pattern and 65 entries verified as a group; a second list of 13 is plausible |
-| [tess-neighbours](tess-neighbours/) | Faint stars right beside planet candidates that have no sharp image, seen in Gaia's raw images | The neighbours are verified; which of them cause the dips is plausible |
+| [tess-neighbours](tess-neighbours/) | Faint stars right beside 11 planet candidates, seen in Gaia's raw images, and what the dips of four of them really are | The neighbours and the causes of three dips are verified; the rest is plausible or open |
 | [negative-results](negative-results/) | Four tests that did not support their idea or could not decide, and why | Main results verified; some power figures are not |
 
 The far-eclipse pattern was reported before us. That page says by whom and what we add.
